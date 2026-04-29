@@ -1,0 +1,1 @@
+Add backtesting code, get performance metrics in comparison to buying and holding tsla or SP500
